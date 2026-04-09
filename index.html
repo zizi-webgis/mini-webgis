@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini WebGIS</title>
+
+  <style>
+    body {
+      font-family: "Times New Roman", serif;
+      text-align: center;
+    }
+
+    #identity {
+      margin-top: 10px;
+      margin-bottom: 20px;
+      font-size: 16px;
+      color: #333;
+    }
+
+    #map {
+      width: 80%;
+      height: 400px;
+      margin: 20px auto;
+      background: linear-gradient(lightblue, lightgreen);
+      position: relative;
+      border: 1px solid #ccc;
+    }
+
+    .marker {
+      width: 12px;
+      height: 12px;
+      position: absolute;
+      border-radius: 50%;
+      cursor: pointer;
+      border: 2px solid white;
+    }
+
+    button {
+      margin: 5px;
+      padding: 10px;
+      font-family: "Times New Roman", serif;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>Mini WebGIS</h2>
+
+  <div id="identity">
+    Rohmatul Azizah &nbsp;&nbsp;|&nbsp;&nbsp; 24/539963/SV/24728
+  </div>
+
+  <!-- BUTTON UTAMA -->
+  <button id="btnAdd">Add Marker</button>
+  <button id="btnClear">Clear All Markers</button>
+
+  <br><br>
+
+  <!-- FILTER WARNA -->
+  <button id="showAll">Show All</button>
+  <button id="showRed" style="background:red;color:white;">Red</button>
+  <button id="showBlue" style="background:blue;color:white;">Blue</button>
+  <button id="showGreen" style="background:green;color:white;">Green</button>
+
+  <div id="map"></div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
